@@ -26,6 +26,82 @@ export interface NewsletterIssue {
 
 export const newsletters: NewsletterIssue[] = [
   {
+    slug: "january-2027",
+    month: "January 2027",
+    publishedLabel: "Monthly Leadership Letter · January 2027",
+    title: "Renew What Runs Beneath Your Leadership",
+    description:
+      "A practical four-part renewal practice for Christian leaders who want to strengthen the inner operating system beneath their leadership, drawn from Stop Leading Alone.",
+    subject: "Renew What Runs Beneath Your Leadership",
+    preheader:
+      "A four-part renewal practice for the inner operating system beneath your leadership.",
+    theme:
+      "Your inner operating system \u2014 awareness, attention, rootedness, boundaries, and rest \u2014 shapes how you lead under pressure far more than your plans do.",
+    letter: [
+      "A new year naturally turns a leader\u2019s attention outward. Goals, budgets, launches, hires, and strategies deserve the center of the page. That outward focus is good.",
+      "Stop Leading Alone invites you to hold one more subject on that page: what is happening within you while you lead. Leadership constantly pulls attention outward, yet your inner reality may shape your leadership more than almost anything else.",
+      "Under the surface runs what the book calls your inner operating system \u2014 your thought patterns, emotional habits, level of rest, stress responses, spiritual grounding, and unexamined fears. It quietly shapes how you interpret pressure, respond under strain, and show up at home and on the team.",
+      "In the moments that test you, leaders do not simply rise to the level of their intentions. They default to the level of their formation.",
+      "This month, make a plan for the year ahead. And make equal room for the renewal beneath it.",
+    ],
+    reflectionQuestion: "What one rhythm is ready to be renewed beneath the surface of my leadership this year?",
+    quote:
+      "Leaders do not simply rise to the level of their intentions. They default to the level of their formation.",
+    signsTitle: "Three signs your inner operating system may be running strained",
+    signs: [
+      {
+        title: "You stay busy enough to avoid deeper reflection.",
+        text: "A crowded calendar becomes a quiet way of avoiding the questions your inner life is raising. Motion looks like health while the soul grows thinner.",
+      },
+      {
+        title: "You carry stress into every room you enter.",
+        text: "The meeting, and then the drive home, and then the table at dinner all carry the same unsettled energy from earlier in the day.",
+      },
+      {
+        title: "Nothing feels settled, even off the clock.",
+        text: "Your body can rest while your attention keeps replaying a decision late into the night. The inner world no longer knows how to power down.",
+      },
+    ],
+    signsClosing:
+      "These descriptions are not complaints. They are clues. They reveal an internal system running on heightened alert. And because they are patterns, they can, by God\u2019s grace through intentional practice, be strengthened and retrained.",
+    frameworkTitle: "Four movements toward a renewed inner operating system",
+    frameworkIntro: "Renewal rarely happens by accident. It grows through rhythms.",
+    shifts: [
+      { from: "reacting on autopilot", to: "noticing what is happening within" },
+      { from: "constant alertness", to: "recovered rhythms of rest" },
+      { from: "performance-driven identity", to: "rootedness in Christ" },
+      { from: "leading alone", to: "wise support and humility" },
+    ],
+    practiceTitle: "Give your inner operating system a 30-minute reset",
+    practiceIntro: "Set aside half an hour, bring a notepad, and move through these four steps.",
+    practice: [
+      {
+        title: "Notice.",
+        text: "What happens to you when pressure rises? Do you speed up or shut down? Talk more or go silent? Become controlling or avoidant, more present to people or less?",
+      },
+      {
+        title: "Trace the pattern.",
+        text: "Name one recurring place where tension, hurry, fear, or spiritual thinness shows up. A pattern you can name, you can change.",
+      },
+      {
+        title: "Renew one rhythm.",
+        text: "Choose one rhythm for this month: prayerful reflection, honest self-examination, a true rest and recovery pattern, or a conversation in wise community. Start smaller than feels impressive.",
+      },
+      {
+        title: "Invite one person.",
+        text: "Leaders are often too close to their own patterns to see them clearly. Ask one trusted person to help you notice what has begun to feel normal and is no longer healthy.",
+      },
+    ],
+    resource: {
+      title: "The Resilience Reset 5-Day Challenge",
+      text: "Use this five-day reset to name what this season has cost you, rebuild margin, practice honest reflection, and take small faithful steps back toward steadier leadership.",
+      href: "/stop-leading-alone-free-resources/#the-resilience-reset-5-day-challenge",
+      label: "Start the 5-Day Reset",
+    },
+    continueTitle: "Strengthen the inner life your leadership is leading from.",
+    continueText: "Explore Stop Leading Alone and other books by John and Jim, or learn how Purpose Driven Consulting and Kingdom Factor help Christian leaders grow through executive coaching, consulting, and peer advisory community.",
+  },
+  {
     slug: "december-2026",
     month: "December 2026",
     publishedLabel: "Monthly Leadership Letter · December 2026",
