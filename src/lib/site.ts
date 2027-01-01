@@ -38,6 +38,7 @@ export const publicRoutes = [
   { path: "/stop-leading-alone-free-resources/", label: "Stop Leading Alone Free Resources", priority: "0.7" },
   { path: "/blog/", label: "Blog and Resources", priority: "0.7" },
   { path: "/newsletter/", label: "Monthly Newsletter", priority: "0.7" },
+  { path: "/newsletter/january-2027/", label: "January 2027 Newsletter", priority: "0.6" },
   { path: "/newsletter/december-2026/", label: "December 2026 Newsletter", priority: "0.6" },
   { path: "/newsletter/november-2026/", label: "November 2026 Newsletter", priority: "0.6" },
   { path: "/newsletter/october-2026/", label: "October 2026 Newsletter", priority: "0.6" },
